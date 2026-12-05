@@ -1,4 +1,6 @@
-const baseURL = `${import.meta.env.VITE_BASE_URL || "http://localhost:5000"}/api/v1`;
+const baseURL = `${import.meta.env.VITE_BASE_URL || "https://library-management-system-dj0m.onrender.com"}/api/v1`;
+
+// const baseURL = `${import.meta.env.VITE_BASE_URL || "http://localhost:5000"}/api/v1`;
 
 export const endpoints = {
   // Auth
