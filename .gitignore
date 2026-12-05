@@ -1,0 +1,18 @@
+# Dependencies
+node_modules
+Server/node_modules
+server/node_modules
+client/node_modules
+
+# Environment variables
+.env
+.env.*
+Server/.env
+server/.env
+client/.env
+
+# Temporary files
+Server/tmp
+server/tmp
+tmp
+*.log
